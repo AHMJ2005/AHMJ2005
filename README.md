@@ -43,5 +43,3 @@
 - 💬 **Talk To Me About:**
   C/C++, compilers, Linux hardening, competitive programming, PCB design, machine learning, or organizing tech events.
 
-- 🎉 **Fun Fact:**
-  I once managed an event called *"Atypical Robbing Balloons"*, which turned out to be an awesome real-world problem-solving experience! 🧩
