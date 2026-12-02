@@ -1,88 +1,47 @@
-<h1 align="center">Hi 👋, I'm Ahmad</h1>
+<h1 align="center">Hi 👋, I'm Ahmad Abu-Jwefell</h1>
+<p align="center">
+  Computer Engineering Student @ J.U.S.T | Software Engineering Cadet @ 42 Amman | Systems, Compilers & Hardware Enthusiast
+</p>
 
-## 👨‍💻 About Me
-
-🚀 Currently Working On:  
-Enhancing my web development skills by learning HTML, CSS, and JavaScript, while also building AI and mobile applications.
-
-🤝 Open to Collaborations:  
-Exciting coding projects, especially in web development, AI, and open-source contributions.
-
-🧠 Looking For Help With:  
-Improving my JavaScript skills and mastering advanced concepts like ES6, the DOM, and responsive web design.
-
-🌱 Currently Learning:  
-- HTML, CSS, JavaScript  
-- Data Structures  
-- Mobile App Development  
-- Machine Learning  
-- Automation  
-- Chatbot Development
-
-🔬 Interests:  
-Hardware, quantum computing, and scientific research in cutting-edge technologies.
-
-💬 Talk To Me About:  
-Web development, managing university events, tech-related topics, programming contests, coding challenges, or AI tools.
-
-🎉 Fun Fact:  
-I once managed an event called _"Atypical Robbing Balloons"_, which was an awesome problem-solving experience! 🧩
-
----
-
-## 🌐 Socials
-
-<p align="left">
-  <a href="https://instagram.com/a7mad_riyad" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/ahmadabujwefell" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://t.me/AHMAJ_05" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="mailto:abojyefl@gamail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://notion.so/AHMJ" target="_blank">
-    <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmadabujwefell" target="_blank">LinkedIn</a> •
+  <a href="https://wiggly-frown-314.notion.site/my-own-compiler-20eb4916ac6580cc8d70efaeaf57d7d2?source=copy_link" target="_blank">Compiler Tutorial</a> •
+  <a href="https://wiggly-frown-314.notion.site/Machine-Learning-20eb4916ac65804f8833e6792402b69f?source=copy_link" target="_blank">Machine Learning Notes</a> •
+  <a href="mailto:arabujweifel23@cit.just.edu.jo">Email</a>
 </p>
 
 ---
-## 💻 Tech Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSharp-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=adobe%20after%20effects&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F61?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Automation-0ABDE3?style=for-the-badge&logo=zapier&logoColor=white" />
-  <img src="https://img.shields.io/badge/Chatbot-008080?style=for-the-badge&logo=botframework&logoColor=white" />
-</p>
+### 👨‍💻 About Me
 
+- 🚀 **Currently Working On:**
+  Building low-level systems software and algorithms in **C/C++** as part of the **42 Amman** Common Core, developing a custom multi-phase compiler from scratch, and pursuing a B.Sc. in **Computer Engineering** at **Jordan University of Science and Technology (J.U.S.T)**.
 
----
+- 🏆 **Achievements & Competitions:**
+  - Ranked **76th globally** out of 19,000+ participants in **IEEEXtreme 19.0** (Team *EvoCoders*).
+  - Built open-weight AI solutions at **JOSA Hacktoberfest Hack Day Amman**.
+  - Competed in the **CTC Line Follower Robotics Competition** and designed PCBs with **KiCad** at JOSA's hardware workshop.
 
-## 📊 GitHub Stats
+- 🤝 **Open to Collaborations:**
+  Systems programming (C/C++), compiler construction, Linux administration & security, open-source tools, and hardware/embedded projects.
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <br />
-</p>
+- 🌱 **Core Skills & Tech Stack:**
+  - **Languages:** C, C++, Bash / Shell Scripting, Assembly (x86_64), Python
+  - **Systems & Security:** Linux (Debian/Fedora), LVM & LUKS Encryption, UFW, SSH, Git, CMake, GDB, Valgrind
+  - **Computer Science & AI:** Algorithms & Data Structures, Compiler Design (Lexing, Parsing, AST, Code Gen), Machine Learning (Supervised & Unsupervised)
+  - **Hardware & Electronics:** Embedded Systems, PCB Design (KiCad), Microcontrollers & Robotics
 
+- 📂 **Featured Projects & Technical Documentation:**
+  - **[Custom Multi-Phase Compiler](https://wiggly-frown-314.notion.site/my-own-compiler-20eb4916ac6580cc8d70efaeaf57d7d2?source=copy_link):** Designed and implemented a compiler covering lexical analysis, parsing, AST construction, and code generation, accompanied by a full technical tutorial.
+  - **Born2beroot (42 Amman):** Hardened a headless Debian server using encrypted LVM partitions, strict `sudo` logging, UFW firewall rules, PAM password policies, and automated Bash monitoring.
+  - **push_swap (42 Amman):** Engineered an optimized stack-sorting algorithm in C under strict operation-count limits.
+  - **[Machine Learning Notes](https://wiggly-frown-314.notion.site/Machine-Learning-20eb4916ac65804f8833e6792402b69f?source=copy_link):** Algorithm implementations, model fitting, and evaluation workflows from Andrew Ng's *Machine Learning Specialization*.
 
----
+- 🔬 **Interests:**
+  Low-level systems architecture, compiler construction, hardware engineering, quantum computing, and scientific research.
 
+- 💬 **Talk To Me About:**
+  C/C++, compilers, Linux hardening, competitive programming, PCB design, machine learning, or organizing tech events.
 
-
-_⭐ Don't forget to give this profile a follow if you like cool tech content!_
+- 🎉 **Fun Fact:**
+  I once managed an event called *"Atypical Robbing Balloons"*, which turned out to be an awesome real-world problem-solving experience! 🧩
